@@ -1,0 +1,231 @@
+ 
+.app-container {
+  display: flex;
+  height: 100vh;
+}
+
+.profile-container {
+  flex: 3;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+.sidebar {
+  width: 250px;  /* Fixed width */
+  min-width: 250px;
+  height: 100vh; /* Full height */
+  background-color: #f4f4e5;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  overflow-y: auto;
+  transition: all 0.3s ease-in-out;
+  
+  /* Ensure it starts from the very left */
+  position: fixed;
+  top: 0;
+  left: 0;
+  border-right: 1px solid #ddd; /* Optional: add a subtle separator */
+}
+
+.logo {
+  width: 40px;   /* Force smaller size */
+  height: 40px;  /* Maintain aspect ratio */
+  display: block;
+  margin: 5px auto; /* Adjust spacing */
+  border-radius: 50%;
+  object-fit: cover; /* Ensures the image fits inside */
+}
+
+
+.logo:hover {
+  transform: scale(1.1); /* Slightly enlarge on hover */
+}
+
+search-bar input {
+  flex: 1;
+  padding: 5px 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.search-button {
+  display: block;
+  width: 50%;
+  padding: 10px;
+  margin-top: 10px;
+  background-color: #FFD700; 
+  color: black;
+  border: none;
+  border-radius: 50px;
+  font-size: 16px;
+  font-weight: normal;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.search-bar button:hover {
+  background-color: #FFC107; 
+}
+.search-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.folder {
+  cursor: pointer;
+  font-weight: bold;
+  padding: 15px;
+  display: flex;
+  align-items: center;
+}
+
+.folder span {
+  margin-left: 8px;
+}
+
+/* Companies List */
+.companies-list {
+margin-top: 10px;
+padding-left: 10px;
+}
+
+/* Each Company */
+.company {
+font-weight: bold;
+cursor: pointer;
+padding: 8px;
+border-radius: 5px;
+transition: background 0.3s;
+display: flex;
+align-items: center;
+}
+
+.company:hover {
+background-color: #f1f3f5;
+}
+
+.seniors-list {
+  margin-left: 20px;
+} 
+
+
+.contact {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  margin-bottom: 10px;
+  padding: 5px;
+  border-radius: 4px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+  background: linear-gradient(135deg, #f5f7fa, #c3cfe2);  /* Gradient background */
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease;
+}
+
+.contact:hover {
+  transform: scale(1.05);  /* Slightly enlarge the card on hover */
+  box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.15);  /* Enhance shadow on hover */
+}
+
+.contact-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  margin-right: 15px;
+}
+
+.contact span {
+  font-size: 16px;
+  font-weight: bold;
+} 
+
+
+.profile-panel {
+  padding: 40px;
+ /* border-radius: 20px;*/
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  margin: auto;
+  width: 50%;
+  max-width: 450px;
+  background: linear-gradient(135deg, #f5f7fa, #a4bce3);
+  margin-right: 300px;
+  text-align: center;
+  border-radius: 50px;
+  box-shadow: 0 4px 8px rgba(40, 38, 38, 0.2);
+  margin-top: 100px; 
+  padding: 20px;
+}
+.profile-panel h2 {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 1px;
+}
+.profile-panel p {
+  font-size: 18px;
+  margin: 5px 0;
+}
+.profile-panel ul {
+  list-style: none;
+  padding: 0;
+}
+
+.profile-panel li {
+  margin: 5px 0;
+}
+.profile-image {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+.message-btn {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  margin-top: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.message-btn:hover {
+  background-color: #0056b3;
+}
+
+.company {
+  padding: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.company:hover {
+  background-color: #f0f0f0;
+}
+
+.company.highlight {
+  /* background-color: #b3edbc;  */
+  background-color: #f0e293;
+  transform: scale(1.05); 
+}
+
+
+
+.selected-company-name {
+  position: absolute;
+  margin-top: 50px;
+  top: 20px;
+  left: 250px; 
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #333;
+  background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+  padding: 8px 15px;
+  border-radius: 8px;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+}
